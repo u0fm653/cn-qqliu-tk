@@ -1,0 +1,30 @@
+/**
+ * For more details on how to configure Wrangler, refer to:
+ * https://developers.cloudflare.com/workers/wrangler/configuration/
+ */
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "cn-qqliu-tk",
+    "main": "worker/index.ts",
+    "compatibility_date": "2025-04-05",
+    "assets": {
+        "not_found_handling": "single-page-application"
+    },
+    "observability": {
+        "enabled": true
+    },
+    // D1数据库绑定
+    "d1_databases": [
+        {
+            "binding": "DB",
+            "database_name": "navigation-db",
+            "database_id": "91ddc3e1-6a88-48e2-a694-82126dfff39f"
+        }
+    ],
+    "vars": {
+        "AUTH_ENABLED": "usj865",
+        "AUTH_USERNAME": "admin",
+        "AUTH_PASSWORD": "Ba@726565366",
+        "AUTH_SECRET": "$2a$12$58LOscUA/VDXMyHlrhmIauspOEhq22XcCiA1RCcqI0VA8rSj4yr3q"
+    }
+}
